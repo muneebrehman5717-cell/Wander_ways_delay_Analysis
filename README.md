@@ -15,5 +15,17 @@ This data does not represent real people, real bookings, or actual client data. 
 
 ## How to Regenerate the Data
 If you want to regenerate the CSV file from scratch, simply run the generator script:
-```bash
 python generate_data.py
+## Data Quality Summary (Before & After Cleaning)
+
+Before cleaning, the raw dataset had the following deliberate issues:
+- **Total Rows:** 612
+- **Duplicate Rows:** 12
+- **Rows with Missing Timestamps:** 30
+- **Rows with Negative Durations:** 19
+
+After running the cleaning script (`clean_data.py`), the dataset was cleaned as follows:
+- **Total Clean Rows:** 552
+- **Rows Removed:** 60 (duplicates + missing + negative durations)
+
+The cleaned dataset is saved as `wanderways_cleaned_data.csv` and is ready for the bottleneck analysis charts.
