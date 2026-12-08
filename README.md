@@ -29,3 +29,19 @@ After running the cleaning script (`clean_data.py`), the dataset was cleaned as 
 - **Rows Removed:** 60 (duplicates + missing + negative durations)
 
 The cleaned dataset is saved as `wanderways_cleaned_data.csv` and is ready for the bottleneck analysis charts.
+## Key Findings
+
+Based on the cleaned data and charts, the operations team should focus on these areas:
+- **Slowest Stage:** The follow-up stage has the highest average delay (~95+ hours), followed by the supplier reply stage (~65 hours). This means closing the loop with customers and waiting for supplier responses is where most time is lost.
+- **Slowest Supplier:** All suppliers show a similar total delay of around 200 hours. There is no single problematic supplier; the delay is a systemic process issue.
+
+## Charts
+
+### 1. Average Delay by Stage
+![Stage Delay](charts/stage_delay.png)
+
+### 2. Average Delay by Supplier
+![Supplier Delay](charts/supplier_delay.png)
+
+### 3. Average Delay by Booking Type
+![Booking Type Delay](charts/booking_type_delay.png)
