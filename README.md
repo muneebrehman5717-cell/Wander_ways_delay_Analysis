@@ -33,11 +33,6 @@ The cleaned dataset is saved as `wanderways_cleaned_data.csv` and is ready for t
 
 Based on the cleaned data and charts, the operations team should focus on these areas:
 - **Slowest Stage:** The follow-up stage has the highest average delay (~95+ hours), followed by the supplier reply stage (~65 hours). This means closing the loop with customers and waiting for supplier responses is where most time is lost.
-- **Slowest Supplier:** All suppliers show a similar total delay of around 200 hours. There is no single problematic supplier; the delay is a systemic process issue.
-## Key Findings
-
-Based on the cleaned data and charts, the operations team should focus on these areas:
-- **Slowest Stage:** The follow-up stage has the highest average delay (~95+ hours), followed by the supplier reply stage (~65 hours). This means closing the loop with customers and waiting for supplier responses is where most time is lost.
 - **Slowest Supplier:** The average delay per supplier is similar across the board (around 33 hours per stage). There is no single problematic supplier; the delay is a systemic process issue.
 
 ## Charts
