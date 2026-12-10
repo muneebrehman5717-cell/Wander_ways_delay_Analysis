@@ -39,3 +39,10 @@ Based on the cleaned data and charts, the operations team should focus on these 
 
 All charts (Delay by Stage, Supplier, and Booking Type) are available in a single PDF file for easy viewing:
 [Click here to view the charts (PDF)](charts/task%202%20.pdf)
+
+## Time-Series Analysis
+
+A detailed one-page findings summary is available in the file [`findings_summary.md`](findings_summary.md). 
+
+The time-series trend chart showing weekly average delays (with a 3-week rolling average) can be viewed here:
+![Delay Trend Chart](charts/delay_trend_chart.png)
