@@ -49,4 +49,4 @@ The time-series trend chart showing weekly average delays (with a 3-week rolling
 
 ## Live Streamlit Dashboard
 You can view the interactive web dashboard for this analysis here: 
-[WanderWays Streamlit App](YOUR_Lhttps://wanderwaysdelayanalysis-erybbqmuidmmzr3csstzx5.streamlit.app/)
+[WanderWays Streamlit App](https://wanderwaysdelayanalysis-erybbqmuidmmzr3csstzx5.streamlit.app/)
